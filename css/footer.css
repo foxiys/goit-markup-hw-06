@@ -8,10 +8,6 @@
   flex-wrap: wrap;
   align-items: center;
   justify-content: center;
-  padding: 0 16px;
-  width: 100%;
-
-  max-width: 1158px;
 }
 .logo-footer {
   display: block;
@@ -179,10 +175,8 @@
     column-gap: 24px;
     row-gap: 72px;
 
-    width: 100%;
-    max-width: 768px;
+    max-width: 584px;
     height: auto;
-    padding: 0 108px;
   }
 
   /* LOGO + TEXT */
@@ -266,9 +260,6 @@
     align-items: flex-start;
     justify-content: flex-start;
     flex-wrap: nowrap;
-    padding: 0 15px;
-
-    max-width: 1158px;
   }
   .logo-footer {
     display: block;
